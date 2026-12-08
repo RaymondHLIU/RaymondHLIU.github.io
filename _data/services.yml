@@ -17,6 +17,9 @@ editorial_and_organizational:
   - organization: Encyclopedia of GIS
     url: https://link.springer.com/referencework/10.1007/978-0-387-35973-1
     role: Field Editor
+  - organization: IEEE BigData 2026
+    url: https://bigdataieee.org/BigData2026/organization/committee/
+    role: PC Vice Co-Chair (Foundation Models for Big Data)
   - organization: IJCAI 2025
     url: https://2025.ijcai.org/
     role: Competition Chair
