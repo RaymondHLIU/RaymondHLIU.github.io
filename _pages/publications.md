@@ -9,7 +9,7 @@ author_profile: false
 <header class="page-heading page-heading--split">
   <div>
     <h1>Full publication list</h1>
-    <p class="publications-heading__meta">2016–2026</p>
+    <p class="publications-heading__meta">2016–{{ site.data.publications.groups.first.year }}</p>
   </div>
   <a class="publications-heading__link" href="{{ site.baseurl }}/publications/">← Selected publications</a>
 </header>
