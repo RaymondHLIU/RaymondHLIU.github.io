@@ -22,7 +22,7 @@ items:
     display: Jan 2026
     featured: true
     content: >-
-      New work at **ICLR 2026** and **The Web Conference 2026** on [multimodal scientific discovery](https://openreview.net/forum?id=kZHSvETWdi), [cooperative urban agents](https://arxiv.org/abs/2503.11739), and [spatiotemporal reasoning](https://arxiv.org/abs/2505.17572).
+      New work at **ICLR 2026** and **The Web Conference 2026** on [multimodal scientific discovery](https://proceedings.iclr.cc/paper_files/paper/2026/hash/c5bf5ddafabe070d214d3f9a6c7e2067-Abstract-Conference.html), [cooperative urban agents](https://proceedings.iclr.cc/paper_files/paper/2026/hash/6d7a9f292360193eb530d693f7941c73-Abstract-Conference.html), and [spatiotemporal reasoning](https://proceedings.iclr.cc/paper_files/paper/2026/hash/a2fac827e992d55dcfdd4263e98528f4-Abstract-Conference.html).
   - date: "2025-11-25"
     display: Nov 2025
     content: >-
@@ -36,7 +36,7 @@ items:
     display: Aug 2025
     featured: true
     content: >-
-      [LLMLight](https://arxiv.org/abs/2312.16044) received the [KDD 2025 Audience Appreciation Award](https://kdd2025.kdd.org/awards/).
+      [LLMLight](https://doi.org/10.1145/3690624.3709379) received the [KDD 2025 Audience Appreciation Award](https://kdd2025.kdd.org/awards/).
   - date: "2025-06-01"
     display: Jun 2025
     content: >-
