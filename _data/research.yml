@@ -24,11 +24,11 @@ themes:
       We develop agents that turn open-ended questions into reproducible end-to-end data science and scientific workflows. Beyond general agent capabilities such as planning, tool use, memory, and self-improvement, we emphasize data-centric intelligence: actively exploring, cleaning, and grounding reasoning in heterogeneous and imperfect data; making methodological choices through execution feedback; and reliably coordinating the full lifecycle from data preparation and modeling to evaluation, interpretation, and deployment.
     related:
       - title: EvoDS
-        url: https://arxiv.org/abs/2606.03841
+        url: https://doi.org/10.1145/3770855.3818002
       - title: MM-Agent
-        url: https://arxiv.org/abs/2505.14148
+        url: https://papers.neurips.cc/paper_files/paper/2025/hash/1ddd6c6909c2a7acf877ce0f84abf6eb-Abstract-Conference.html
       - title: MoSciBench
-        url: https://openreview.net/forum?id=kZHSvETWdi
+        url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/c5bf5ddafabe070d214d3f9a6c7e2067-Abstract-Conference.html
   - id: grounded-physical-agents
     title: Grounded Physical Agents
     image: /images/research/grounded-physical-agents.svg
@@ -36,15 +36,15 @@ themes:
       We build agents that perceive and act through spatiotemporal signals, tools, simulators, APIs, and multi-agent interaction. Real-world systems—especially cities—provide a demanding testbed where decisions must respect physical constraints, uncertainty, coordination requirements, and downstream consequences.
     related:
       - title: DeepTravel
-        url: https://arxiv.org/abs/2509.21842
+        url: https://doi.org/10.1145/3770855.3818359
       - title: USTBench
-        url: https://arxiv.org/abs/2505.17572
+        url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/a2fac827e992d55dcfdd4263e98528f4-Abstract-Conference.html
       - title: CoLLMLight
-        url: https://arxiv.org/abs/2503.11739
+        url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/6d7a9f292360193eb530d693f7941c73-Abstract-Conference.html
       - title: CityNav
-        url: https://arxiv.org/abs/2510.07825
+        url: https://doi.org/10.1145/3774904.3792418
       - title: LLMLight
-        url: https://arxiv.org/abs/2312.16044
+        url: https://doi.org/10.1145/3690624.3709379
   - id: models-of-dynamic-worlds
     title: Models of Dynamic Worlds
     image: /images/research/models-dynamic-worlds.svg
@@ -52,7 +52,7 @@ themes:
       We study predictive models that learn transferable representations of complex, evolving environments. Our goal is to capture dynamics across scales, domains, and observation patterns while retaining the efficiency, robustness, and adaptability needed for scientific and operational use.
     related:
       - title: UniExtreme
-        url: https://arxiv.org/abs/2508.01426
+        url: https://doi.org/10.1145/3770854.3780172
       - title: CompactST
         url: https://www.vldb.org/pvldb/vol18/p2149-han.pdf
       - title: BigST
