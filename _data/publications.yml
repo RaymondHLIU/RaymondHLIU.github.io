@@ -4,6 +4,13 @@ groups:
   id: '2027'
   papers:
   - "**[TIST]** <ins>Weijia Zhang</ins>, <ins>Jindong Han</ins>, <ins>Zhao Xu</ins>, <ins>Hang Ni</ins>, <ins>Tengfei Lyu</ins>, ***Hao Liu\\**** and Hui Xiong. [Towards Urban General Intelligence: A Review and Outlook of Urban Foundation Models](https://doi.org/10.1145/3821528). ACM Transactions on Intelligent Systems and Technology, 18(1), pp. 1–63, 2027 (published online in 2026)."
+  - "**[ICLR]** <ins>Wenzhao Jiang</ins>, <ins>Siqi Lai</ins>, <ins>Hang Ni</ins> and ***Hao Liu***. MCMem: Metacognitive Memory for Self-Aware Reliance in Long-Horizon LLM Agents. Accepted to ICLR 2027."
+  - "**[ICLR]** <ins>Jiajun Yao</ins> and ***Hao Liu***. Vision-Language Models as End-to-End Combinatorial Optimization Solvers. Accepted to ICLR 2027."
+  - "**[ICLR]** <ins>Siqi Lai</ins> and ***Hao Liu***. EvolveLight: A Self-Evolving Agentic Framework for Adaptive Traffic Signal Control. Accepted to ICLR 2027."
+  - "**[ICLR]** <ins>Yansong Ning</ins>, Jingwen Ye, Zhongkai Wu, Yang Sun, Yiqin Zhu, Xingyi Li, Weidong Zhang and ***Hao Liu\\****. [VibeWorlding: Can Multimodal Agents Construct 3D Open Worlds End-to-End?](https://arxiv.org/abs/2608.15265) Accepted to ICLR 2027."
+  - "**[KDD]** <ins>Siqi Lai</ins>, Pan Zhang, <ins>Yuping Zhou</ins>, <ins>Jindong Han</ins>, <ins>Yansong Ning</ins> and ***Hao Liu***. [TrafficClaw: A Generalizable LLM Agent for Urban Traffic Control in the Unified Physical Environment](https://arxiv.org/abs/2604.17456). Accepted to KDD 2027 (Research Track)."
+  - "**[VLDB]** <ins>Tengfei Lyu</ins>, <ins>Zirui Yuan</ins>, Xu Liu, Kai Wan, Zihao Lu, Li Ma and ***Hao Liu\\****. [ProfiLLM: Utility-Aligned Agentic User Profiling for Industrial Ride-Hailing Dispatch](https://arxiv.org/abs/2606.18803). Accepted to VLDB 2027."
+  - "**[KDD]** <ins>Zirui Yuan</ins>, <ins>Tengfei Lyu</ins>, Kai Wan, Xu Liu, Zhui Sun, Zihao Lu, Li Ma and ***Hao Liu***. [DispatchEvolve: Autonomous Policy Evolution for Industrial Ride-Hailing Dispatch Engines with Multi-Objective Constraints](https://dispatchevolve.github.io/). Accepted to KDD 2027 (ADS Track)."
 - year: '2026'
   id: '2026'
   papers:
