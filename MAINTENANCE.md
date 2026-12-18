@@ -180,6 +180,8 @@ CCF 分级以当前正式版目录为准。Findings、short paper、demo、works
 
 提交前，对照用户给出的清单逐篇核验渲染后的顺序和通讯作者星号。整批或按会议指定的通讯作者标注要覆盖每篇相关论文；信息不明确时先核实，不按作者位置推断。
 
+会议论文先对照同一会议往年的完整引用。未正式出版时使用 “In Proceedings of the …, 地点, 年份 (to appear).”，保留已确认的 track，不补猜页码、卷期或 DOI。正式出版后按会议惯例更新并去掉 “(to appear)”。“Accepted to …” 等录用表述仅用于新闻，不代替论文引用。
+
 更新论文时同步判断是否发布 Recent Update：
 
 - 新增 CCF A 类 full/regular paper：自动在 `_data/news.yml` 增加一条新闻；

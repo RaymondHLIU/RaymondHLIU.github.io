@@ -44,6 +44,14 @@ end
 
 full_links = {}
 full_citations.each do |citation|
+  if citation.match?(/(?:[.?!)]\s+|\()accepted\s+(?:to|at|by|for)\b/i)
+    errors << "Use a proceedings citation, not an acceptance announcement: #{citation[0, 90]}"
+  end
+  if citation.start_with?("**[ICLR]**", "**[KDD]**", "**[VLDB]**") &&
+     citation.include?("(to appear)") && !citation.match?(/In Proceedings of .+, \d{4} \(to appear\)\.\z/)
+    errors << "Expected proceedings, year and (to appear) for forthcoming paper: #{citation[0, 90]}"
+  end
+
   citation.scan(/\[([^\]]+)\]\(([^)]+)\)/).each do |title, url|
     full_links[normalize_title(title)] = url
   end
