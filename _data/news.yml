@@ -1,4 +1,9 @@
 items:
+  - date: "2026-12-17"
+    display: Dec 2026
+    featured: true
+    content: >-
+      Four papers were accepted to **ICLR 2027**, two to **KDD 2027**, and one to **VLDB 2027**. [View papers →](/publications/full/#publications-2027)
   - date: "2026-08-21"
     display: Aug 2026
     featured: true
