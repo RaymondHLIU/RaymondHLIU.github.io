@@ -17,6 +17,31 @@ full_citations = full_groups.flat_map { |group| group.fetch("papers") }
 selected_papers = selected_themes.flat_map { |theme| theme.fetch("papers") }
 errors = []
 
+# The homepage update hook uses the publication list itself as its queue.
+# Keep CI offline; the editing assistant checks public candidates (AGENTS.md).
+papers_2027 = full_groups.find { |group| group["year"].to_s == "2027" }.fetch("papers")
+batch = ["MCMem:", "Vision-Language Models as End-to-End", "EvolveLight:",
+         "VibeWorlding:", "TrafficClaw:", "DispatchEvolve:", "ProfiLLM:"]
+positions = batch.map do |key|
+  matches = papers_2027.each_index.select { |i| papers_2027[i].include?(key) }
+  unless matches.size == 1
+    errors << "#{key} expected one 2027 entry, found #{matches.size}"
+    next
+  end
+
+  citation = papers_2027[matches.first]
+  errors << "#{key} missing Hao Liu's corresponding-author mark" unless citation.include?('Hao Liu\*')
+  matches.first
+end.compact
+errors << "December 2026 acceptance order changed" unless positions == positions.sort
+
+papers_2027.each do |paper|
+  next unless paper.start_with?("**[ICLR]**") && batch.first(3).any? { |key| paper.include?(key) }
+  next if paper.match?(%r{\[[^\]]+\]\((?:https?://|/)[^)]+\)})
+
+  puts "Pending paper link: #{paper}"
+end
+
 full_links = {}
 full_citations.each do |citation|
   citation.scan(/\[([^\]]+)\]\(([^)]+)\)/).each do |title, url|

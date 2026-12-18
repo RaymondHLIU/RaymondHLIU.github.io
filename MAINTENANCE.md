@@ -168,7 +168,7 @@ RA、intern 或 visiting student 加入 `alumni.assistants`：
 
 ### 9. 更新 Full Publication List
 
-在 `_data/publications.yml` 的对应年份中加入完整引用。每一年严格按以下层级排列；同一层级内尽量保留原有相对顺序：
+在 `_data/publications.yml` 的对应年份中加入完整引用。用户明确给出论文顺序时，保持该批次的原始顺序，不因会议分级或 track 拆开、重排。未指定顺序时，按以下层级排列；同一层级内尽量保留原有相对顺序：
 
 1. 期刊论文；
 2. CCF A 类会议论文；
@@ -176,7 +176,9 @@ RA、intern 或 visiting student 加入 `alumni.assistants`：
 4. CCF C 类会议论文；
 5. 未被 CCF 正式分级的论文或 track。
 
-CCF 分级以当前正式版目录为准。Findings、short paper、demo、workshop 等不继承主会议的 CCF 等级，统一放在正式分级论文之后。
+CCF 分级以当前正式版目录为准。Findings、short paper、demo、workshop 等不继承主会议的 CCF 等级，默认放在正式分级论文之后。
+
+提交前，对照用户给出的清单逐篇核验渲染后的顺序和通讯作者星号。整批或按会议指定的通讯作者标注要覆盖每篇相关论文；信息不明确时先核实，不按作者位置推断。
 
 更新论文时同步判断是否发布 Recent Update：
 
