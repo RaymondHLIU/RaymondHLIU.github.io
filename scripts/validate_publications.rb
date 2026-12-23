@@ -21,7 +21,7 @@ errors = []
 # Keep CI offline; the editing assistant checks public candidates (AGENTS.md).
 papers_2027 = full_groups.find { |group| group["year"].to_s == "2027" }.fetch("papers")
 batch = ["MCMem:", "Vision-Language Models as End-to-End", "EvolveLight:",
-         "VibeWorlding:", "TrafficClaw:", "DispatchEvolve:", "ProfiLLM:"]
+         "VibeWorlding:", "UniT:", "DispatchEvolve:", "ProfiLLM:"]
 positions = batch.map do |key|
   matches = papers_2027.each_index.select { |i| papers_2027[i].include?(key) }
   unless matches.size == 1
